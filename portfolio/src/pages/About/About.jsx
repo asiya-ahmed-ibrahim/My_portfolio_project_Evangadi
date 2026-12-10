@@ -13,15 +13,14 @@ function About() {
         skills in front-end and back-end development.
       </p>
       <p className={styles.paragraph}>
-        Currently I'm a first year student at Shaggar Institute of Technology, planning to pursue my
-        bachelor's degree in AI and IT. I'm highly motivated in my academics and
+        I'm highly motivated in my academics and
         I engage well in new opportunities. I use a logical approach when it
         comes to problem solving.
       </p>
 
       <h2 className={styles.subheading}>My Journey</h2>
       <div className={styles.timeline}>
-        <motion.div
+        {/* <motion.div
           className={styles.timelineItem}
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -31,7 +30,7 @@ function About() {
           <h3>Shaggar Institute of Technology</h3>
           <p>first year student</p>
           {/* Started BSc in AI and IT */}
-        </motion.div>
+        </motion.div> */}
 
         <motion.div
           className={styles.timelineItem}
